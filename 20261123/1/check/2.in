@@ -1,0 +1,16 @@
+@objcount
+class A:
+    def __init__(self, x):
+        self.x = x
+
+    def __del__(self):
+        print("Deleted", self.x)
+
+a = A(10)
+b = A(20)
+print(a.x, b.x)
+print(A.counter)
+del a
+print(A.counter)
+del b
+print(A.counter)

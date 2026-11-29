@@ -1,0 +1,12 @@
+class B:
+    x = Num()
+    y = Num()
+
+a, b = B(), B()
+a.x = 2.5
+a.y = "abc"
+b.x = (1, 2)
+print(a.x, a.y)
+print(b.x, b.y)
+b.y = 7
+print(a.y, b.y)

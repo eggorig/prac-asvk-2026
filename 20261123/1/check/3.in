@@ -1,0 +1,16 @@
+@objcount
+class B:
+    def __init__(self, x, y):
+        self.s = x + y
+
+    def __del__(self):
+        print(self.s)
+
+a = B(2, 3)
+b = B(4, 5)
+print(B.counter)
+print(a.s, b.s)
+del a
+print(B.counter)
+del b
+print(B.counter)
