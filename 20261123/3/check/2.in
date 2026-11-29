@@ -1,0 +1,22 @@
+v = Vowel(a=5, y=10)
+print(v.answer)
+
+try:
+    v.answer = 7
+except AttributeError:
+    print("Error")
+
+try:
+    print(v.e)
+except AttributeError:
+    print("Error")
+
+try:
+    print(v.b)
+except AttributeError:
+    print("Error")
+
+try:
+    v.b = 3
+except AttributeError:
+    print("Error")

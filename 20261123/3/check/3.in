@@ -1,0 +1,10 @@
+v = Vowel(a=1, e=2, i=3)
+v.full = True
+print(v.full)
+
+v.o = v.u = v.y = 5
+v.full = False
+print(v.full)
+
+del v.a
+print(v.full)
