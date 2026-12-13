@@ -1,0 +1,12 @@
+store 6 a
+store 2 b
+mul a b c
+out c
+ifgt a b next
+out b
+next: div c b d
+out d
+div a z e
+out e
+stop
+out a

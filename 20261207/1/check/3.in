@@ -1,0 +1,11 @@
+class C(metaclass=dump):
+    def __init__(self, x):
+        self.x = x
+
+    def calc(self, a, b=1):
+        return self.x + a * b
+
+c = C(x=10)
+print(c.calc(2, 3))
+print(c.calc(a=4, b=2))
+

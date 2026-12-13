@@ -1,0 +1,13 @@
+class C(metaclass=dump):
+    x = 5
+
+    def get(self):
+        return self.x
+
+    def add(self, n):
+        return self.x + n
+
+c = C()
+print(c.x)
+print(c.get())
+print(c.add(3))

@@ -1,0 +1,5 @@
+store 5 a
+store 10 b
+out a
+ifeq a b finish
+out b
