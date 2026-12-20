@@ -1,0 +1,9 @@
+async def main():
+    A = [4, 1, 3, 2]
+    tasks, B = await mtasks(A)
+    print(len(tasks))
+    random.shuffle(tasks)
+    await asyncio.gather(*tasks)
+    print(*B)
+
+asyncio.run(main())
